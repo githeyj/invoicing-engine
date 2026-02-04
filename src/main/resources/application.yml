@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+etims:
+  base-url: https://etims-api-sbx.kra.go.ke/etims-api
+  tin: P600001793A
+  bhfId: "00"
+  cmcKey: "0CE2A443ADE44141A888F1525E4425290F6BD000D1684C3AB23D"
+  headers:
+    pin: "tin"
+    branch: "bhfId"
+    cmcKey: "cmcKey"
